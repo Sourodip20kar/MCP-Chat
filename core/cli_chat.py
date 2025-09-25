@@ -53,11 +53,9 @@ class CliChat(Chat):
 
         words = query.split()
         command = words[0].replace("/", "")
-
-        # Check if there is a document ID provided
         if len(words) < 2:
             print("Command requires a document ID.")
-            return True # Command was handled, but with an error
+            return True
 
         messages = await self.doc_client.get_prompt(
             command, {"doc_id": words[1]}

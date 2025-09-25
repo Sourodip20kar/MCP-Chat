@@ -17,9 +17,9 @@ gemini_model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 gemini_api_key = os.getenv("GEMINI_API_KEY")
 
 
-assert gemini_model, "Error: CLAUDE_MODEL cannot be empty. Update .env"
+assert gemini_model, "Error: GEMINI_MODEL cannot be empty. Update main.py"
 assert gemini_api_key, (
-    "Error: ANTHROPIC_API_KEY cannot be empty. Update .env"
+    "Error: GEMINI_API_KEY cannot be empty. Update .env"
 )
 
 
